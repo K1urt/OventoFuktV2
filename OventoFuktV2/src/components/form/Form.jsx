@@ -1,7 +1,7 @@
 import "./Form.css";
 import { useState, useRef } from "react";
 import emailjs from "@emailjs/browser";
-
+import { Link } from "react-router-dom";
 const Form = () => {
   const form = useRef();
   const [statusMessage, setStatusMessage] = useState("");
@@ -92,6 +92,18 @@ const Form = () => {
             rows="5"
             placeholder="Skriv ditt meddelande här..."
             required></textarea>
+        </div>
+        <div className="formGroupCheckbox">
+          <input
+            type="checkbox"
+            id="privacyPolicy"
+            name="privacy_policy_accepted"
+            required
+          />
+          <label htmlFor="privacyPolicy">
+            Jag godkänner att Ovento Fukt behandlar mina uppgifter för att hantera mitt ärende. Läs mer i vår{" "}
+            <Link to="/integritetspolicy">Integritetspolicy</Link>
+          </label>
         </div>
         <div className="btnContainer">
           <button

@@ -1,4 +1,3 @@
-import React from "react";
 import HeroSection from "../../components/heroSection/HeroSection";
 import Services from "../../components/companysServices/Services";
 import "./Home.css";

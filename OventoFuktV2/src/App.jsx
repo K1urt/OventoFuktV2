@@ -8,7 +8,7 @@ import Home from "./pages/home/Home";
 import About from "./pages/about/About";
 import Contact from "./pages/contact/Contact";
 import Team from "./pages/Team";
-
+import PrivacyPolicy from "./pages/privacyPolicy/PrivacyPolicy";
 import Footer from "./components/footer/Footer";
 
 function App() {
@@ -37,6 +37,11 @@ function App() {
             <Route
               path="/team"
               element={<Team />}></Route>
+          </Routes>
+           <Routes>
+            <Route
+              path="/integritetspolicy"
+              element={<PrivacyPolicy />}></Route>
           </Routes>
           <Footer />
         </BrowserRouter>

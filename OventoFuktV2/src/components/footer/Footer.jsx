@@ -1,7 +1,7 @@
 import React from "react";
 import "./Footer.css";
 import FooterIcons from "../../data/FooterIcons";
-
+import { Link } from "react-router-dom";
 const Footer = () => {
   const contactInfo = [
     {
@@ -65,7 +65,15 @@ const Footer = () => {
           ))}
         </div>
 
-        <p className="footerCopy">© 2026 Ovento Fukt AB</p>
+        <div className="footerBottom">
+          <p className="footerCopy">© 2026 Ovento Fukt AB</p>
+          
+          <Link
+            to="/integritetspolicy"
+            className="footerPolicyLink">
+            Integritetspolicy
+          </Link>
+        </div>
       </div>
     </footer>
   );

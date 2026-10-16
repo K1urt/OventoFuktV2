@@ -1,0 +1,77 @@
+.privacyPolicy {
+  max-width: 1800px;
+  margin-inline: auto;
+  display: flex;
+  justify-content: center;
+  background-color: var(--Secondary-color);
+  color: var(--Primary-color);
+
+  .privacyCard {
+    width: clamp(250px, 100%, 850px);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    line-height: 1.6;
+  }
+
+  .privacyHeader {
+    border-bottom: 1px solid var(--Primary-color);
+    padding-bottom: 1rem;
+
+    .title.h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      opacity: 0.85;
+    }
+  }
+
+  .introText {
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+
+  .privacySection {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .privacyList {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    li {
+      font-size: 1rem;
+    }
+  }
+
+  .contactBox {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    border: 1px solid var(--Primary-color);
+    border-radius: 0.75rem;
+    background-color: rgba(0, 0, 0, 0.03);
+
+    .contactDetails {
+      margin-top: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+
+      a {
+        color: var(--Primary-color);
+        text-decoration: underline;
+
+        &:hover {
+          opacity: 0.8;
+        }
+      }
+    }
+  }
+}

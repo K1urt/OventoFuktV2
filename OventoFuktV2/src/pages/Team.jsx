@@ -1,4 +1,3 @@
-import React from "react";
 import Employees from "../components/employees/Employees";
 import SEO from "../components/SEO";
 const Team = () => {
